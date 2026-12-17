@@ -1,0 +1,52 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JPTR.Coop - How it Started!</title>
+    <meta
+      name="description"
+      content="A manifesto journey toward Humanity OS: human-centered digital infrastructure for identity, memory, collective knowledge, growth, and governance."
+    />
+    <script>
+      try {
+        const direction = sessionStorage.getItem("jptrPageTransitionDirection");
+        if (direction === "forward" || direction === "backward") {
+          document.documentElement.classList.add(`transition-${direction}`);
+          sessionStorage.removeItem("jptrPageTransitionDirection");
+        }
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="overview-page" data-page-index="0">
+   
+    <main>
+      <section class="scene direction" id="direction" data-chapter="04">
+        <div class="direction-header">
+          <h2 class="reveal">How it Started!</h2>
+          <p class="powered-by">Powered<br />by</p>
+          <a class="direction-brand reveal" href="index.html" aria-label="JPTR.Coop — Frontpage">
+            <img src="assets/jptr-logo-dark.png" alt="JPTR.Coop" />
+          </a>
+        </div>
+        <div class="direction-definition reveal">
+          <p>Not a finished system.</p>
+          <p>Not a final answer.</p>
+          <p>A direction toward infrastructure that begins with the human.</p>
+        </div>
+        <nav class="layer-sequence" aria-label="The five layers of Humanity OS">
+          <a href="identity.html" data-page-index="1">Existence</a>
+          <a href="memory.html" data-page-index="2">Memory</a>
+          <a href="knowledge.html" data-page-index="3">Knowledge</a>
+          <a href="growth.html" data-page-index="4">Growth</a>
+          <a href="governance.html" data-page-index="5">Governance</a>
+        </nav>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

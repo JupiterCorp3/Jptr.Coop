@@ -3,11 +3,20 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>JPTR.Coop - How it Started!</title>
+    <title>JPTR.Coop</title>
     <meta
       name="description"
       content="A manifesto journey toward Humanity OS: human-centered digital infrastructure for identity, memory, collective knowledge, growth, and governance."
     />
+    <script>
+      try {
+        const direction = sessionStorage.getItem("jptrPageTransitionDirection");
+        if (direction === "forward" || direction === "backward") {
+          document.documentElement.classList.add(`transition-${direction}`);
+          sessionStorage.removeItem("jptrPageTransitionDirection");
+        }
+      } catch {}
+    </script>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -66,19 +75,19 @@
 
       <section class="scene question" id="turning-point" data-chapter="03">
         <h2 class="question-heading reveal">
-          Perhaps we don't need to build even more systems.<br />
-          Perhaps we need to rethink who we're actually building them for.
+          Perhaps we don't need to<br />build even more systems.<br />
+          But rethink who we're<br />building them for.
         </h2>
         <p class="question-paragraph question-first reveal">
           What if economic cooperation wasn't determined solely by existing corporate
           structures, but could be shaped by the people who contribute to it and are affected
           by it?
         </p>
-        <div class="human-orbit" aria-hidden="true">
-          <span class="orbit orbit-one"></span>
-          <span class="orbit orbit-two"></span>
-          <span class="orbit orbit-three"></span>
-          <span class="orbit-core">Human</span>
+        <div class="human-orbit">
+          <span class="orbit orbit-one" aria-hidden="true"></span>
+          <span class="orbit orbit-two" aria-hidden="true"></span>
+          <span class="orbit orbit-three" aria-hidden="true"></span>
+          <a class="orbit-core" href="presentation.html" aria-label="How it Started!">Human</a>
         </div>
         <p class="question-paragraph question-second reveal">
           We can use technology to reconnect people. We can create structures in which
@@ -86,176 +95,12 @@
           opposing forces.
         </p>
         <p class="question-paragraph question-third reveal">
-          We don't need a finished rulebook to begin. We need people who are willing to think
-          together, explore possibilities and take responsibility for what emerges.
+          We need people who are willing to think together, explore possibilities and take
+          responsibility for what emerges.
         </p>
-        <a class="question-next reveal" href="#direction">And that is</a>
+        <a class="question-next reveal" href="presentation.html">And that is</a>
       </section>
 
-<section class="scene direction" id="direction" data-chapter="04">
-        <h2 class="reveal">How it Started!</h2>
-        <div class="direction-definition reveal">
-          <p>Not a finished system.</p>
-          <p>Not a final answer.</p>
-          <p>A direction toward infrastructure that begins with the human.</p>
-        </div>
-        <div class="layer-sequence" aria-label="The five layers of Humanity OS">
-          <span>Identity</span>
-          <span>Memory</span>
-          <span>Knowledge</span>
-          <span>Growth</span>
-          <span>Governance</span>
-        </div>
-      </section>
-
-      <section class="chapter identity-chapter" id="identity" data-chapter="05">
-        <div class="chapter-number">01</div>
-        <div class="chapter-body">
-          <p class="chapter-label reveal">Identity</p>
-          <h2 class="reveal">One human.<br />One protected continuity.</h2>
-          <p class="chapter-lead reveal">
-            Identity should not belong to an app, platform, company, or institution. It should
-            protect the connection between the physical person and their digital existence.
-          </p>
-          <div class="chapter-notes reveal">
-            <p>Devices become doorways, not containers of life.</p>
-            <p>Permissions become contextual, temporary, and traceable.</p>
-            <p>Security works quietly around the person.</p>
-          </div>
-          <p class="chapter-conclusion reveal">You own yourself again.</p>
-        </div>
-      </section>
-
-      <section class="chapter memory-chapter" id="memory" data-chapter="06">
-        <div class="chapter-number">02</div>
-        <div class="chapter-body">
-          <p class="chapter-label reveal">Memory</p>
-          <h2 class="reveal">Memory is not the file.<br />Memory is the connection.</h2>
-          <p class="chapter-lead reveal">
-            Receipts, objects, health context, contracts, learning, projects, relationships,
-            permissions, and responsibilities can become private life infrastructure around
-            the person.
-          </p>
-          <div class="memory-thread reveal" aria-label="An example of connected personal memory">
-            <span>Camera</span>
-            <i></i>
-            <span>Receipt</span>
-            <i></i>
-            <span>Warranty</span>
-            <i></i>
-            <span>Repair</span>
-            <i></i>
-            <span>Learning</span>
-          </div>
-          <p class="chapter-conclusion reveal">
-            The AI does not own the memory. It helps the human find the thread again.
-          </p>
-        </div>
-      </section>
-
-      <section class="chapter knowledge-chapter" id="knowledge" data-chapter="07">
-        <div class="chapter-number">03</div>
-        <div class="chapter-body">
-          <p class="chapter-label reveal">Collective knowledge</p>
-          <h2 class="reveal">Humanity remembers what humanity has learned.</h2>
-          <p class="chapter-lead reveal">
-            Personal memory remains private. Shared understanding becomes a living structure of
-            evidence, contributors, confidence, disagreement, open questions, and revision.
-          </p>
-          <div class="knowledge-lines reveal">
-            <p><span>Known</span> What evidence currently supports.</p>
-            <p><span>Uncertain</span> What humanity is still learning.</p>
-            <p><span>Changed</span> How understanding evolved over time.</p>
-            <p><span>Connected</span> What new pathways become possible.</p>
-          </div>
-          <p class="chapter-conclusion reveal">Stewardship, not ownership.</p>
-        </div>
-      </section>
-
-      <section class="chapter growth-chapter" id="growth" data-chapter="08">
-        <div class="chapter-number">04</div>
-        <div class="chapter-body">
-          <p class="chapter-label reveal">Growth</p>
-          <h2 class="reveal">A person is not a score.</h2>
-          <p class="chapter-lead reveal">
-            Understanding grows through connections: concepts, practice, memory, reflection,
-            teaching, failure, rest, and lived experience. The system reveals possible bridges.
-            It does not prescribe who a person must become.
-          </p>
-          <div class="mindmap reveal" aria-label="A living map of human capability">
-            <span class="mind-node center">Understanding</span>
-            <span class="mind-node node-a">Practice</span>
-            <span class="mind-node node-b">Memory</span>
-            <span class="mind-node node-c">Curiosity</span>
-            <span class="mind-node node-d">Teaching</span>
-            <span class="mind-node node-e">Rest</span>
-          </div>
-          <p class="chapter-conclusion reveal">Support without prescription.</p>
-        </div>
-      </section>
-
-      <section class="chapter governance-chapter" id="governance" data-chapter="09">
-        <div class="chapter-number">05</div>
-        <div class="chapter-body">
-          <p class="chapter-label reveal">Governance</p>
-          <h2 class="reveal">How do we decide together without creating a new ruler?</h2>
-          <p class="chapter-lead reveal">
-            Governance is not introduced as control. It is living coordination: transparent,
-            accountable, revisable, and capable of evolving while the individual remains
-            protected.
-          </p>
-          <div class="governance-tension reveal">
-            <div>
-              <strong>Every human matters equally.</strong>
-              <p>Participation cannot become a hierarchy of human worth.</p>
-            </div>
-            <span>and</span>
-            <div>
-              <strong>Complexity needs understanding.</strong>
-              <p>Context and expertise cannot disappear from difficult decisions.</p>
-            </div>
-          </div>
-          <p class="chapter-conclusion reveal">
-            The unresolved questions are not weaknesses. They are the place where the
-            cooperative work begins.
-          </p>
-        </div>
-      </section>
-
-      <section class="scene assistance" data-chapter="10">
-        <p class="chapter-label reveal">The boundary</p>
-        <div class="assistance-statements">
-          <p class="reveal">AI should not become a ruler.</p>
-          <p class="reveal">Blockchain should not become a prison.</p>
-          <p class="reveal">Biometrics should not become surveillance.</p>
-          <p class="reveal">Governance should not become automated domination.</p>
-        </div>
-        <h2 class="reveal">
-          The tools exist <span>around the person</span>, never above them.
-        </h2>
-      </section>
-
-      <section class="finale" id="move">
-        <p class="chapter-label reveal">The beginning, not the end</p>
-        <h2 class="reveal">
-          This vision cannot remain in one person’s hands.
-        </h2>
-        <p class="finale-text reveal">
-          JPTR.Coop is not meant to own Humanity OS. It is meant to gather people, refine the
-          questions, test possible structures, and become larger than its first perspective.
-        </p>
-        <div class="responsibility reveal">
-          <p>We are all responsible for the world we are walking on.</p>
-          <strong>What kind of world do we want to build?</strong>
-        </div>
-        <a
-          class="move-button reveal"
-          href="mailto:hello@jptr.coop?subject=I%20want%20to%20help%20build%20Humanity%20OS"
-        >
-          <span>Begin the work</span>
-          <span aria-hidden="true">→</span>
-        </a>
-      </section>
     </main>
 
     <script src="script.js"></script>

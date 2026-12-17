@@ -1,0 +1,65 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JPTR.Coop - Memory</title>
+    <meta
+      name="description"
+      content="A manifesto journey toward Humanity OS: human-centered digital infrastructure for identity, memory, collective knowledge, growth, and governance."
+    />
+    <script>
+      try {
+        const direction = sessionStorage.getItem("jptrPageTransitionDirection");
+        if (direction === "forward" || direction === "backward") {
+          document.documentElement.classList.add(`transition-${direction}`);
+          sessionStorage.removeItem("jptrPageTransitionDirection");
+        }
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="layer-page" data-page-index="2" data-previous-page="identity.html">
+   
+<header class="layer-header">
+        <a class="layer-home" href="presentation.html" data-page-index="0">How it Started!</a>
+        <nav class="layer-sequence" aria-label="Humanity OS layers">
+          <a href="identity.html" data-page-index="1">Existence</a>
+          <a href="memory.html" data-page-index="2" aria-current="page">Memory</a>
+          <a href="knowledge.html" data-page-index="3">Knowledge</a>
+          <a href="growth.html" data-page-index="4">Growth</a>
+          <a href="governance.html" data-page-index="5">Governance</a>
+        </nav>
+        <div class="layer-progress" aria-hidden="true"><span></span></div>
+      </header>
+    <main>
+      <section class="chapter memory-chapter" id="memory" data-chapter="06">
+        <div class="chapter-number">02</div>
+        <div class="chapter-body memory-content">
+          <h1 class="reveal">Memory</h1>
+          <h2 class="memory-subtitle reveal">Your life has a history. What if it could finally connect the dots?</h2>
+
+          <p class="chapter-lead reveal">Think about everything that makes up your life. The things you own, the places you've been, the people you've met, the things you've learned, the decisions you've made and the experiences you've lived through.</p>
+          <p class="memory-statement reveal">They are connected by a story — your story.</p>
+          <p class="reveal">Yet most digital systems remember only isolated pieces. How it Started explores a different possibility: a personal memory that connects the dots.</p>
+
+          <h2 class="reveal">More than remembering.</h2>
+          <p class="reveal">A broken appliance could lead straight to its purchase date, receipt, warranty and compatible replacement parts. A kitchen could become a place your assistant actually understands: what's in stock, what will spoil soon, and what you could make from it.</p>
+          <p class="reveal">And when life gets complicated, those connections become even more valuable.</p>
+          <p class="reveal">An accident, an insurance claim or an unexpected bill can turn into hours of searching, paperwork and correspondence. Your memory could bring the relevant information together, identify what needs to be done and help prepare documents, submit claims and follow up on their progress.</p>
+          <p class="memory-statement reveal">Less time chasing paperwork. More time getting on with life.</p>
+
+          <h2 class="reveal">A librarian for your life.</h2>
+          <p class="reveal">An AI assistant becomes the librarian of your life. In the background, it keeps your personal information organised as things change: connecting new information to existing records, keeping details up to date and tracking ongoing matters. It maintains the structure so that information stays useful and accessible over time.</p>
+
+          <a class="layer-next" href="knowledge.html" data-page-index="3">Next layer: Knowledge <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+

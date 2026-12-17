@@ -1,0 +1,51 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JPTR.Coop - The Beginning, Together</title>
+    <meta
+      name="description"
+      content="A manifesto journey toward Humanity OS: human-centered digital infrastructure for identity, memory, collective knowledge, growth, and governance."
+    />
+    <script>
+      try {
+        const direction = sessionStorage.getItem("jptrPageTransitionDirection");
+        if (direction === "forward" || direction === "backward") {
+          document.documentElement.classList.add(`transition-${direction}`);
+          sessionStorage.removeItem("jptrPageTransitionDirection");
+        }
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="closing-page" data-page-index="6" data-previous-page="governance.html">
+   
+<header class="layer-header">
+        <a class="layer-home" href="presentation.html" data-page-index="0">How it Started!</a>
+        <nav class="layer-sequence" aria-label="Humanity OS layers">
+          <a href="identity.html" data-page-index="1">Existence</a>
+          <a href="memory.html" data-page-index="2">Memory</a>
+          <a href="knowledge.html" data-page-index="3">Knowledge</a>
+          <a href="growth.html" data-page-index="4">Growth</a>
+          <a href="governance.html" data-page-index="5">Governance</a>
+        </nav>
+        <div class="layer-progress" aria-hidden="true"><span></span></div>
+      </header>
+    <main>
+      <section class="finale closing-finale" id="move" data-chapter="10">
+        <h2 class="reveal">The Beginning, Together</h2>
+        <p class="finale-text reveal">Humanity OS is not a finished blueprint for how everyone must live. It is an invitation to explore how we could organise ourselves differently.</p>
+        <p class="finale-text reveal">That is where JPTR.Coop begins: bringing people together, questioning established structures, testing new approaches and deciding how the first steps should look.</p>
+        <div class="responsibility reveal">
+          <strong>We are all responsible for the world we are walking on.</strong>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+

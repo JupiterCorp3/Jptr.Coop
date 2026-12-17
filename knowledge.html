@@ -1,0 +1,65 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JPTR.Coop - Knowledge</title>
+    <meta
+      name="description"
+      content="A manifesto journey toward Humanity OS: human-centered digital infrastructure for identity, memory, collective knowledge, growth, and governance."
+    />
+    <script>
+      try {
+        const direction = sessionStorage.getItem("jptrPageTransitionDirection");
+        if (direction === "forward" || direction === "backward") {
+          document.documentElement.classList.add(`transition-${direction}`);
+          sessionStorage.removeItem("jptrPageTransitionDirection");
+        }
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="layer-page" data-page-index="3" data-previous-page="memory.html">
+   
+<header class="layer-header">
+        <a class="layer-home" href="presentation.html" data-page-index="0">How it Started!</a>
+        <nav class="layer-sequence" aria-label="Humanity OS layers">
+          <a href="identity.html" data-page-index="1">Existence</a>
+          <a href="memory.html" data-page-index="2">Memory</a>
+          <a href="knowledge.html" data-page-index="3" aria-current="page">Knowledge</a>
+          <a href="growth.html" data-page-index="4">Growth</a>
+          <a href="governance.html" data-page-index="5">Governance</a>
+        </nav>
+        <div class="layer-progress" aria-hidden="true"><span></span></div>
+      </header>
+    <main>
+      <section class="chapter knowledge-chapter" id="knowledge" data-chapter="07">
+        <div class="chapter-number">03</div>
+        <div class="chapter-body knowledge-content">
+          <h1 class="reveal">Knowledge</h1>
+          <h2 class="knowledge-subtitle reveal">Where does everything we figure out actually go?</h2>
+
+          <p class="reveal">Think about how much human effort vanishes into thin air. Someone cracks a problem on one side of the world, while another person—or another team—burns weeks trying to solve the exact same puzzle from scratch. Patents sit on shelves. Research stays locked inside closed rooms. Hard-won lessons get buried in old files or forgotten the moment someone moves on.</p>
+          <p class="reveal">Collective knowledge asks a daring question: What if what we learn didn't scatter to the winds, but instead came together in a shared, living knowledge base for all of us?</p>
+
+          <h2 class="reveal">Doubt Has Room to Breathe</h2>
+          <p class="reveal">Truth isn’t a statue carved in stone; it’s a conversation that refuses to go stale.</p>
+          <p class="reveal">Most systems pretend certainty is a badge of honor, hiding every crack until everything breaks. Real knowledge breathes differently. It carries its history in plain sight—who built it, what evidence backs it, where the doubts still linger, which paths failed along the way, and where rival theories clash.</p>
+          <p class="reveal">Where uncertainty isn’t swept under the rug, real breakthroughs begin.</p>
+
+          <h2 class="reveal">Beyond Laboratories and Institutions</h2>
+          <p class="reveal">Everyday patterns can also help us understand larger questions. With voluntary contributions for clearly defined purposes, research could examine topics such as food consumption, energy use, mobility or resource distribution. The resulting findings could help identify needs, improve planning and reveal opportunities that are difficult to see from isolated data.</p>
+
+          <h3 class="knowledge-subsection reveal">A World Shaped Around Real Needs</h3>
+          <p class="reveal">When we finally see how resources move and where real needs lie, everyday systems—food, energy, care, learning—can be shaped around human life instead of old habits.</p>
+
+          <a class="layer-next" href="growth.html" data-page-index="4">Next layer: Growth <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
